@@ -51,7 +51,7 @@ juce::AudioProcessorValueTreeState::ParameterLayout Parameters::createParameterL
         bypassParamID, "Bypass", false));
 
     layout.add(std::make_unique<juce::AudioParameterBool>(
-        cabEnableParamID, "Cab Enable", false));
+        cabEnableParamID, "Cab Enable", true));
 
     layout.add(std::make_unique<juce::AudioParameterBool>(
         cabNormParamID, "Cab normalize", true));
